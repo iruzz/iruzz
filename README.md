@@ -1,4 +1,4 @@
-<h1>Hi 👋, I'm iruzz</h1>
+<h1>Hi 👋 I'm iruzz</h1>
 <h4>Just a guy who writes code and breaks stuff</h4>
 
 # 💻 Tech Stack:
